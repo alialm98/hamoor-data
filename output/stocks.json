@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T20:05:57.081605+00:00",
+  "lastUpdated": "2026-12-17T13:38:25.963421+00:00",
   "currency": "KWD",
   "stockCount": 139,
   "stocks": [
@@ -12,8 +12,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.777,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.773,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -278,11 +278,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.776,
-          "v": 6544639
-        },
         {
           "d": "2026-08-16",
           "c": 0.776,
@@ -727,6 +722,11 @@
           "d": "2026-12-16",
           "c": 0.777,
           "v": 6309577
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.773,
+          "v": 11702265
         }
       ],
       "hasFullHistory": true,
@@ -963,8 +963,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.897,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.892,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -1219,11 +1219,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.872,
-          "v": 3284216
-        },
         {
           "d": "2026-08-16",
           "c": 0.872,
@@ -1668,6 +1663,11 @@
           "d": "2026-12-16",
           "c": 0.897,
           "v": 2229144
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.892,
+          "v": 10970539
         }
       ],
       "hasFullHistory": true,
@@ -1904,8 +1904,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.653,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.656,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -2120,11 +2120,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.651,
-          "v": 681726
-        },
         {
           "d": "2026-08-16",
           "c": 0.651,
@@ -2569,6 +2564,11 @@
           "d": "2026-12-16",
           "c": 0.653,
           "v": 1385104
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.656,
+          "v": 2029517
         }
       ],
       "hasFullHistory": true,
@@ -2805,8 +2805,8 @@
       "sector": "Telecommunications",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.566,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.569,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -2981,11 +2981,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.622,
-          "v": 3087121
-        },
         {
           "d": "2026-08-16",
           "c": 0.622,
@@ -3429,7 +3424,12 @@
         {
           "d": "2026-12-16",
           "c": 0.566,
-          "v": 2263603
+          "v": 2309737
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.569,
+          "v": 5142240
         }
       ],
       "hasFullHistory": true,
@@ -3651,8 +3651,8 @@
       "sector": "Real Estate",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.99,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.993,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -3877,11 +3877,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.98,
-          "v": 715601
-        },
         {
           "d": "2026-08-16",
           "c": 0.98,
@@ -4326,6 +4321,11 @@
           "d": "2026-12-16",
           "c": 0.99,
           "v": 567331
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.993,
+          "v": 1339734
         }
       ],
       "hasFullHistory": true,
@@ -4562,8 +4562,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.239,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.241,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -4638,11 +4638,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.28,
-          "v": 3194280
-        },
         {
           "d": "2026-08-16",
           "c": 0.28,
@@ -5087,6 +5082,11 @@
           "d": "2026-12-16",
           "c": 0.239,
           "v": 14053368
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.241,
+          "v": 4808515
         }
       ],
       "hasFullHistory": true,
@@ -5315,8 +5315,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.325,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.324,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -5481,11 +5481,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.362,
-          "v": 2159697
-        },
         {
           "d": "2026-08-16",
           "c": 0.362,
@@ -5930,6 +5925,11 @@
           "d": "2026-12-16",
           "c": 0.325,
           "v": 4947074
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.324,
+          "v": 3051547
         }
       ],
       "hasFullHistory": true,
@@ -6166,8 +6166,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.505,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.491,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -6362,11 +6362,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.517,
-          "v": 794508
-        },
         {
           "d": "2026-08-16",
           "c": 0.517,
@@ -6811,6 +6806,11 @@
           "d": "2026-12-16",
           "c": 0.505,
           "v": 59691
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.491,
+          "v": 210535
         }
       ],
       "hasFullHistory": true,
@@ -7039,8 +7039,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.181,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.182,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -7245,11 +7245,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.189,
-          "v": 653558
-        },
         {
           "d": "2026-08-16",
           "c": 0.189,
@@ -7694,6 +7689,11 @@
           "d": "2026-12-16",
           "c": 0.181,
           "v": 6742069
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.182,
+          "v": 15974340
         }
       ],
       "hasFullHistory": true,
@@ -7923,7 +7923,7 @@
       "marketType": "Premier Market",
       "isin": null,
       "lastClosePrice": 0.264,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -8088,11 +8088,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.273,
-          "v": 5112996
-        },
         {
           "d": "2026-08-16",
           "c": 0.273,
@@ -8537,6 +8532,11 @@
           "d": "2026-12-16",
           "c": 0.264,
           "v": 1950500
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.264,
+          "v": 4557532
         }
       ],
       "hasFullHistory": true,
@@ -8773,8 +8773,8 @@
       "sector": "Telecommunications",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 1.888,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.895,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -8889,11 +8889,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.64,
-          "v": 34389
-        },
         {
           "d": "2026-08-16",
           "c": 1.64,
@@ -9338,6 +9333,11 @@
           "d": "2026-12-16",
           "c": 1.888,
           "v": 19380
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.895,
+          "v": 1691
         }
       ],
       "hasFullHistory": true,
@@ -9566,8 +9566,8 @@
       "sector": "Telecommunications",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.575,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.579,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -9682,11 +9682,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.596,
-          "v": 1564686
-        },
         {
           "d": "2026-08-16",
           "c": 0.596,
@@ -10131,6 +10126,11 @@
           "d": "2026-12-16",
           "c": 0.575,
           "v": 358710
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.579,
+          "v": 679327
         }
       ],
       "hasFullHistory": true,
@@ -10375,8 +10375,8 @@
       "sector": "Banks",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.159,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.161,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -10531,11 +10531,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.174,
-          "v": 4059930
-        },
         {
           "d": "2026-08-16",
           "c": 0.174,
@@ -10979,7 +10974,12 @@
         {
           "d": "2026-12-16",
           "c": 0.159,
-          "v": 11873069
+          "v": 12114381
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.161,
+          "v": 12076338
         }
       ],
       "hasFullHistory": true,
@@ -11216,8 +11216,8 @@
       "sector": "Industrials",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 0.204,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.202,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -11382,11 +11382,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.234,
-          "v": 1751324
-        },
         {
           "d": "2026-08-16",
           "c": 0.234,
@@ -11831,6 +11826,11 @@
           "d": "2026-12-16",
           "c": 0.204,
           "v": 5984364
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.202,
+          "v": 3951598
         }
       ],
       "hasFullHistory": true,
@@ -12067,8 +12067,8 @@
       "sector": "Financial Services",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 3.019,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 3.035,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -12143,11 +12143,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 2.831,
-          "v": 136108
-        },
         {
           "d": "2026-08-16",
           "c": 2.831,
@@ -12592,6 +12587,11 @@
           "d": "2026-12-16",
           "c": 3.019,
           "v": 168189
+        },
+        {
+          "d": "2026-12-17",
+          "c": 3.035,
+          "v": 81893
         }
       ],
       "hasFullHistory": true,
@@ -12821,7 +12821,7 @@
       "marketType": "Premier Market",
       "isin": null,
       "lastClosePrice": 0.244,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -12996,11 +12996,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.254,
-          "v": 1629234
-        },
         {
           "d": "2026-08-16",
           "c": 0.254,
@@ -13445,6 +13440,11 @@
           "d": "2026-12-16",
           "c": 0.244,
           "v": 4920816
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.244,
+          "v": 3501605
         }
       ],
       "hasFullHistory": true,
@@ -13690,7 +13690,7 @@
       "marketType": "Premier Market",
       "isin": null,
       "lastClosePrice": 2.163,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -13815,11 +13815,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 2.348,
-          "v": 58700
-        },
         {
           "d": "2026-08-16",
           "c": 2.348,
@@ -14264,6 +14259,11 @@
           "d": "2026-12-16",
           "c": 2.163,
           "v": 215962
+        },
+        {
+          "d": "2026-12-17",
+          "c": 2.163,
+          "v": 157468
         }
       ],
       "hasFullHistory": true,
@@ -14484,8 +14484,8 @@
       "sector": "Transportation",
       "marketType": "Premier Market",
       "isin": null,
-      "lastClosePrice": 1.306,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.33,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -14600,11 +14600,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.786,
-          "v": 199840
-        },
         {
           "d": "2026-08-16",
           "c": 1.786,
@@ -15049,6 +15044,11 @@
           "d": "2026-12-16",
           "c": 1.306,
           "v": 325935
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.33,
+          "v": 548331
         }
       ],
       "hasFullHistory": true,
@@ -15269,8 +15269,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 1.555,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.54,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -15335,11 +15335,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.708,
-          "v": 1218113
-        },
         {
           "d": "2026-08-16",
           "c": 1.708,
@@ -15784,6 +15779,11 @@
           "d": "2026-12-16",
           "c": 1.555,
           "v": 82649
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.54,
+          "v": 151607
         }
       ],
       "hasFullHistory": true,
@@ -16012,8 +16012,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.345,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.347,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -16238,11 +16238,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.328,
-          "v": 222566
-        },
         {
           "d": "2026-08-16",
           "c": 0.328,
@@ -16687,6 +16682,11 @@
           "d": "2026-12-16",
           "c": 0.345,
           "v": 420015
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.347,
+          "v": 1455454
         }
       ],
       "hasFullHistory": true,
@@ -16907,8 +16907,8 @@
       "sector": "Consumer Discretionary",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.924,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.922,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -17023,11 +17023,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.951,
-          "v": 626197
-        },
         {
           "d": "2026-08-16",
           "c": 0.951,
@@ -17472,6 +17467,11 @@
           "d": "2026-12-16",
           "c": 0.924,
           "v": 36995
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.922,
+          "v": 648071
         }
       ],
       "hasFullHistory": true,
@@ -17708,8 +17708,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.23,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.227,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -17754,11 +17754,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.279,
-          "v": 255229
-        },
         {
           "d": "2026-08-16",
           "c": 0.279,
@@ -18203,6 +18198,11 @@
           "d": "2026-12-16",
           "c": 0.23,
           "v": 3279452
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.227,
+          "v": 115714
         }
       ],
       "hasFullHistory": true,
@@ -18439,8 +18439,8 @@
       "sector": "Consumer Staples",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 1.014,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.02,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -18565,11 +18565,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.158,
-          "v": 33788
-        },
         {
           "d": "2026-08-16",
           "c": 1.158,
@@ -19014,6 +19009,11 @@
           "d": "2026-12-16",
           "c": 1.014,
           "v": 96612
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.02,
+          "v": 515319
         }
       ],
       "hasFullHistory": true,
@@ -19250,8 +19250,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0748,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.075,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -19346,11 +19346,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0784,
-          "v": 5820018
-        },
         {
           "d": "2026-08-16",
           "c": 0.0784,
@@ -19795,6 +19790,11 @@
           "d": "2026-12-16",
           "c": 0.0748,
           "v": 15663481
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.075,
+          "v": 10192330
         }
       ],
       "hasFullHistory": true,
@@ -20032,7 +20032,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.16,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -20217,11 +20217,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.188,
-          "v": 1000571
-        },
         {
           "d": "2026-08-16",
           "c": 0.188,
@@ -20666,6 +20661,11 @@
           "d": "2026-12-16",
           "c": 0.16,
           "v": 464266
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.16,
+          "v": 3560704
         }
       ],
       "hasFullHistory": true,
@@ -20878,8 +20878,8 @@
       "sector": "Transportation",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.138,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.14,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -21054,11 +21054,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.152,
-          "v": 27026870
-        },
         {
           "d": "2026-08-16",
           "c": 0.152,
@@ -21503,6 +21498,11 @@
           "d": "2026-12-16",
           "c": 0.138,
           "v": 11473610
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.14,
+          "v": 12903904
         }
       ],
       "hasFullHistory": true,
@@ -21739,8 +21739,8 @@
       "sector": "Basic Materials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.705,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.691,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -21865,11 +21865,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.691,
-          "v": 984775
-        },
         {
           "d": "2026-08-16",
           "c": 0.691,
@@ -22314,6 +22309,11 @@
           "d": "2026-12-16",
           "c": 0.705,
           "v": 428920
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.691,
+          "v": 765551
         }
       ],
       "hasFullHistory": true,
@@ -22550,8 +22550,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.295,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.296,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -22656,11 +22656,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.318,
-          "v": 566177
-        },
         {
           "d": "2026-08-16",
           "c": 0.318,
@@ -23104,7 +23099,12 @@
         {
           "d": "2026-12-16",
           "c": 0.295,
-          "v": 812466
+          "v": 842923
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.296,
+          "v": 82579
         }
       ],
       "hasFullHistory": true,
@@ -23341,8 +23341,8 @@
       "sector": "Basic Materials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.349,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.347,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -23417,11 +23417,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.406,
-          "v": 62
-        },
         {
           "d": "2026-08-16",
           "c": 0.406,
@@ -23866,6 +23861,11 @@
           "d": "2026-12-16",
           "c": 0.349,
           "v": 96140
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.347,
+          "v": 5111
         }
       ],
       "hasFullHistory": true,
@@ -24087,7 +24087,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 1.118,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [
         {
@@ -24202,11 +24202,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-11",
-          "c": 1.25,
-          "v": 0
-        },
         {
           "d": "2026-08-12",
           "c": 1.24,
@@ -24651,6 +24646,11 @@
           "d": "2026-12-15",
           "c": 1.118,
           "v": 300
+        },
+        {
+          "d": "2026-12-16",
+          "c": 1.118,
+          "v": 0
         }
       ],
       "hasFullHistory": true,
@@ -24887,8 +24887,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.19,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.189,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -24983,11 +24983,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.206,
-          "v": 115822
-        },
         {
           "d": "2026-08-16",
           "c": 0.206,
@@ -25432,6 +25427,11 @@
           "d": "2026-12-16",
           "c": 0.19,
           "v": 38001
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.189,
+          "v": 71751
         }
       ],
       "hasFullHistory": true,
@@ -25660,8 +25660,8 @@
       "sector": "Consumer Discretionary",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.53,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.527,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -25696,11 +25696,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.567,
-          "v": 292150
-        },
         {
           "d": "2026-08-16",
           "c": 0.567,
@@ -26145,6 +26140,11 @@
           "d": "2026-12-16",
           "c": 0.53,
           "v": 1701405
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.527,
+          "v": 447095
         }
       ],
       "hasFullHistory": true,
@@ -26381,8 +26381,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.326,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.322,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -26537,11 +26537,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.401,
-          "v": 1762035
-        },
         {
           "d": "2026-08-16",
           "c": 0.401,
@@ -26986,6 +26981,11 @@
           "d": "2026-12-16",
           "c": 0.326,
           "v": 1424416
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.322,
+          "v": 1994077
         }
       ],
       "hasFullHistory": true,
@@ -27222,16 +27222,11 @@
       "sector": "Consumer Discretionary",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.845,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.839,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.03,
-          "v": 890097
-        },
         {
           "d": "2026-08-16",
           "c": 1.03,
@@ -27676,6 +27671,11 @@
           "d": "2026-12-16",
           "c": 0.845,
           "v": 765478
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.839,
+          "v": 251368
         }
       ],
       "hasFullHistory": true,
@@ -27745,8 +27745,8 @@
       "sector": "Insurance",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 1.271,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.214,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -27861,11 +27861,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.21,
-          "v": 674
-        },
         {
           "d": "2026-08-16",
           "c": 1.21,
@@ -28310,6 +28305,11 @@
           "d": "2026-12-16",
           "c": 1.271,
           "v": 92687
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.214,
+          "v": 2532
         }
       ],
       "hasFullHistory": true,
@@ -28546,8 +28546,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.229,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.226,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -28652,11 +28652,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.268,
-          "v": 2971084
-        },
         {
           "d": "2026-08-16",
           "c": 0.268,
@@ -29100,7 +29095,12 @@
         {
           "d": "2026-12-16",
           "c": 0.229,
-          "v": 625169
+          "v": 631158
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.226,
+          "v": 3907822
         }
       ],
       "hasFullHistory": true,
@@ -29329,8 +29329,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.47,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.468,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -29435,11 +29435,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.438,
-          "v": 2906003
-        },
         {
           "d": "2026-08-16",
           "c": 0.438,
@@ -29884,6 +29879,11 @@
           "d": "2026-12-16",
           "c": 0.47,
           "v": 1148676
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.468,
+          "v": 1194372
         }
       ],
       "hasFullHistory": true,
@@ -30112,8 +30112,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.411,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.409,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -30148,11 +30148,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.361,
-          "v": 978945
-        },
         {
           "d": "2026-08-16",
           "c": 0.361,
@@ -30597,6 +30592,11 @@
           "d": "2026-12-16",
           "c": 0.411,
           "v": 1413446
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.409,
+          "v": 823735
         }
       ],
       "hasFullHistory": true,
@@ -30826,7 +30826,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.39,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -30941,16 +30941,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.414,
-          "v": 200
-        },
-        {
-          "d": "2026-08-13",
-          "c": 0.41,
-          "v": 54003
-        },
         {
           "d": "2026-08-16",
           "c": 0.41,
@@ -31390,6 +31380,16 @@
           "d": "2026-12-15",
           "c": 0.39,
           "v": 6042
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.39,
+          "v": 0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.39,
+          "v": 4000
         }
       ],
       "hasFullHistory": true,
@@ -31626,8 +31626,8 @@
       "sector": "Insurance",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.857,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.856,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -31752,11 +31752,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.725,
-          "v": 0
-        },
         {
           "d": "2026-08-16",
           "c": 0.725,
@@ -32201,6 +32196,11 @@
           "d": "2026-12-16",
           "c": 0.857,
           "v": 14739
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.856,
+          "v": 20560
         }
       ],
       "hasFullHistory": true,
@@ -32430,15 +32430,10 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.32,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.56,
-          "v": 5094609
-        },
         {
           "d": "2026-08-16",
           "c": 0.56,
@@ -32883,6 +32878,11 @@
           "d": "2026-12-16",
           "c": 0.32,
           "v": 576759
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.32,
+          "v": 129762
         }
       ],
       "hasFullHistory": true,
@@ -33120,7 +33120,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.9,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [
         {
@@ -33195,11 +33195,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-11",
-          "c": 0.93,
-          "v": 2
-        },
         {
           "d": "2026-08-12",
           "c": 1.023,
@@ -33644,6 +33639,11 @@
           "d": "2026-12-15",
           "c": 0.9,
           "v": 0
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.9,
+          "v": 0
         }
       ],
       "hasFullHistory": true,
@@ -33881,7 +33881,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.127,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -34046,11 +34046,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.141,
-          "v": 4160517
-        },
         {
           "d": "2026-08-16",
           "c": 0.141,
@@ -34495,6 +34490,11 @@
           "d": "2026-12-16",
           "c": 0.127,
           "v": 576108
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.127,
+          "v": 101857
         }
       ],
       "hasFullHistory": true,
@@ -34723,16 +34723,11 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.247,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.245,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.271,
-          "v": 2237216
-        },
         {
           "d": "2026-08-16",
           "c": 0.271,
@@ -35177,6 +35172,11 @@
           "d": "2026-12-16",
           "c": 0.247,
           "v": 699637
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.245,
+          "v": 910469
         }
       ],
       "hasFullHistory": true,
@@ -35312,8 +35312,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.245,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePrice": 0.244,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -35438,16 +35438,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.271,
-          "v": 26363
-        },
-        {
-          "d": "2026-08-13",
-          "c": 0.271,
-          "v": 2163
-        },
         {
           "d": "2026-08-16",
           "c": 0.271,
@@ -35887,6 +35877,16 @@
           "d": "2026-12-15",
           "c": 0.245,
           "v": 1000
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.245,
+          "v": 0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.244,
+          "v": 6420
         }
       ],
       "hasFullHistory": true,
@@ -36108,8 +36108,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.738,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.742,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -36254,11 +36254,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.906,
-          "v": 1722532
-        },
         {
           "d": "2026-08-16",
           "c": 0.906,
@@ -36703,6 +36698,11 @@
           "d": "2026-12-16",
           "c": 0.738,
           "v": 1073238
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.742,
+          "v": 719575
         }
       ],
       "hasFullHistory": true,
@@ -36916,7 +36916,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.168,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -37532,11 +37532,6 @@
       ],
       "recentPrices": [
         {
-          "d": "2026-08-13",
-          "c": 0.138,
-          "v": 13629492
-        },
-        {
           "d": "2026-08-16",
           "c": 0.138,
           "v": 0
@@ -37980,6 +37975,11 @@
           "d": "2026-12-16",
           "c": 0.168,
           "v": 11507952
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.168,
+          "v": 10696274
         }
       ],
       "hasFullHistory": true,
@@ -38216,8 +38216,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.491,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.482,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -38282,11 +38282,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.619,
-          "v": 437860
-        },
         {
           "d": "2026-08-16",
           "c": 0.619,
@@ -38731,6 +38726,11 @@
           "d": "2026-12-16",
           "c": 0.491,
           "v": 310818
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.482,
+          "v": 960262
         }
       ],
       "hasFullHistory": true,
@@ -38960,7 +38960,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.311,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -39005,11 +39005,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.291,
-          "v": 489797
-        },
         {
           "d": "2026-08-16",
           "c": 0.291,
@@ -39453,7 +39448,12 @@
         {
           "d": "2026-12-16",
           "c": 0.311,
-          "v": 2017522
+          "v": 2125418
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.311,
+          "v": 977564
         }
       ],
       "hasFullHistory": true,
@@ -39682,8 +39682,8 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 1.189,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.181,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -39808,11 +39808,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.46,
-          "v": 0
-        },
         {
           "d": "2026-08-16",
           "c": 1.46,
@@ -40257,6 +40252,11 @@
           "d": "2026-12-16",
           "c": 1.189,
           "v": 3623
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.181,
+          "v": 7336
         }
       ],
       "hasFullHistory": true,
@@ -40485,8 +40485,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.55,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.554,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -40621,11 +40621,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.636,
-          "v": 1742285
-        },
         {
           "d": "2026-08-16",
           "c": 0.636,
@@ -41070,6 +41065,11 @@
           "d": "2026-12-16",
           "c": 0.55,
           "v": 176376
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.554,
+          "v": 363497
         }
       ],
       "hasFullHistory": true,
@@ -41283,8 +41283,8 @@
       "sector": "Insurance",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.36,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.369,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -41509,11 +41509,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.361,
-          "v": 0
-        },
         {
           "d": "2026-08-16",
           "c": 0.361,
@@ -41958,6 +41953,11 @@
           "d": "2026-12-16",
           "c": 0.36,
           "v": 114175
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.369,
+          "v": 58512
         }
       ],
       "hasFullHistory": true,
@@ -42194,8 +42194,8 @@
       "sector": "Insurance",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.37,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.368,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -42220,11 +42220,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.47,
-          "v": 35000
-        },
         {
           "d": "2026-08-16",
           "c": 0.47,
@@ -42669,6 +42664,11 @@
           "d": "2026-12-16",
           "c": 0.37,
           "v": 132028
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.368,
+          "v": 133443
         }
       ],
       "hasFullHistory": true,
@@ -42898,7 +42898,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.791,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -43013,11 +43013,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.662,
-          "v": 1000
-        },
         {
           "d": "2026-08-16",
           "c": 0.662,
@@ -43462,6 +43457,11 @@
           "d": "2026-12-16",
           "c": 0.791,
           "v": 503
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.791,
+          "v": 501
         }
       ],
       "hasFullHistory": true,
@@ -43691,7 +43691,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 1.345,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [
         {
@@ -43796,11 +43796,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 1.29,
-          "v": 0
-        },
         {
           "d": "2026-08-13",
           "c": 1.29,
@@ -44245,6 +44240,11 @@
           "d": "2026-12-15",
           "c": 1.345,
           "v": 0
+        },
+        {
+          "d": "2026-12-16",
+          "c": 1.345,
+          "v": 0
         }
       ],
       "hasFullHistory": true,
@@ -44482,7 +44482,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.266,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -44597,11 +44597,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.292,
-          "v": 328487
-        },
         {
           "d": "2026-08-16",
           "c": 0.292,
@@ -45046,6 +45041,11 @@
           "d": "2026-12-16",
           "c": 0.266,
           "v": 79720
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.266,
+          "v": 39842
         }
       ],
       "hasFullHistory": true,
@@ -45282,8 +45282,8 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.3,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.303,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -45398,11 +45398,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.356,
-          "v": 4115648
-        },
         {
           "d": "2026-08-16",
           "c": 0.356,
@@ -45847,6 +45842,11 @@
           "d": "2026-12-16",
           "c": 0.3,
           "v": 936248
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.303,
+          "v": 1391789
         }
       ],
       "hasFullHistory": true,
@@ -46084,7 +46084,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.305,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -46119,11 +46119,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.341,
-          "v": 1686338
-        },
         {
           "d": "2026-08-16",
           "c": 0.341,
@@ -46568,6 +46563,11 @@
           "d": "2026-12-16",
           "c": 0.305,
           "v": 54262
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.305,
+          "v": 889243
         }
       ],
       "hasFullHistory": true,
@@ -46759,7 +46759,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.155,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -46854,11 +46854,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.189,
-          "v": 4801746
-        },
         {
           "d": "2026-08-16",
           "c": 0.189,
@@ -47303,6 +47298,11 @@
           "d": "2026-12-16",
           "c": 0.155,
           "v": 1412932
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.155,
+          "v": 3367090
         }
       ],
       "hasFullHistory": true,
@@ -47539,8 +47539,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.348,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.349,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -47635,11 +47635,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.401,
-          "v": 316286
-        },
         {
           "d": "2026-08-16",
           "c": 0.401,
@@ -48083,7 +48078,12 @@
         {
           "d": "2026-12-16",
           "c": 0.348,
-          "v": 104324
+          "v": 105225
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.349,
+          "v": 688820
         }
       ],
       "hasFullHistory": true,
@@ -48304,8 +48304,8 @@
       "sector": "Technology",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.548,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.562,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -48420,11 +48420,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.54,
-          "v": 1001
-        },
         {
           "d": "2026-08-13",
           "c": 0.534,
@@ -48869,6 +48864,11 @@
           "d": "2026-12-16",
           "c": 0.548,
           "v": 2409
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.562,
+          "v": 304
         }
       ],
       "hasFullHistory": true,
@@ -49097,8 +49097,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.286,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.29,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -49213,11 +49213,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.328,
-          "v": 8758543
-        },
         {
           "d": "2026-08-16",
           "c": 0.328,
@@ -49662,6 +49657,11 @@
           "d": "2026-12-16",
           "c": 0.286,
           "v": 487438
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.29,
+          "v": 991454
         }
       ],
       "hasFullHistory": true,
@@ -49898,8 +49898,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.239,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.232,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -50004,11 +50004,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.253,
-          "v": 221280
-        },
         {
           "d": "2026-08-16",
           "c": 0.253,
@@ -50453,6 +50448,11 @@
           "d": "2026-12-16",
           "c": 0.239,
           "v": 86952
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.232,
+          "v": 207547
         }
       ],
       "hasFullHistory": true,
@@ -51470,8 +51470,8 @@
       "sector": "Transportation",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.399,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePrice": 0.393,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -51516,16 +51516,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.427,
-          "v": 12913
-        },
-        {
-          "d": "2026-08-13",
-          "c": 0.42,
-          "v": 121997
-        },
         {
           "d": "2026-08-16",
           "c": 0.42,
@@ -51965,6 +51955,16 @@
           "d": "2026-12-15",
           "c": 0.399,
           "v": 40942
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.399,
+          "v": 0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.393,
+          "v": 47494
         }
       ],
       "hasFullHistory": true,
@@ -52193,8 +52193,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.227,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.22,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -52239,11 +52239,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.173,
-          "v": 5309066
-        },
         {
           "d": "2026-08-16",
           "c": 0.173,
@@ -52688,6 +52683,11 @@
           "d": "2026-12-16",
           "c": 0.227,
           "v": 12218510
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.22,
+          "v": 5038267
         }
       ],
       "hasFullHistory": true,
@@ -52925,7 +52925,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.118,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -52970,11 +52970,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.192,
-          "v": 1666439
-        },
         {
           "d": "2026-08-16",
           "c": 0.192,
@@ -53419,6 +53414,11 @@
           "d": "2026-12-16",
           "c": 0.118,
           "v": 5674320
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.118,
+          "v": 770390
         }
       ],
       "hasFullHistory": true,
@@ -53655,8 +53655,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.122,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.12,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -53771,11 +53771,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.138,
-          "v": 125155
-        },
         {
           "d": "2026-08-16",
           "c": 0.138,
@@ -54220,6 +54215,11 @@
           "d": "2026-12-16",
           "c": 0.122,
           "v": 25222
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.12,
+          "v": 41232
         }
       ],
       "hasFullHistory": true,
@@ -54448,8 +54448,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.157,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.158,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -54544,11 +54544,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.205,
-          "v": 66693
-        },
         {
           "d": "2026-08-16",
           "c": 0.205,
@@ -54993,6 +54988,11 @@
           "d": "2026-12-16",
           "c": 0.157,
           "v": 15195
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.158,
+          "v": 10020
         }
       ],
       "hasFullHistory": true,
@@ -55221,8 +55221,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.288,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePrice": 0.289,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -55327,16 +55327,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.308,
-          "v": 10020
-        },
-        {
-          "d": "2026-08-13",
-          "c": 0.295,
-          "v": 57993
-        },
         {
           "d": "2026-08-16",
           "c": 0.295,
@@ -55776,6 +55766,16 @@
           "d": "2026-12-15",
           "c": 0.288,
           "v": 4800
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.288,
+          "v": 0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.289,
+          "v": 609
         }
       ],
       "hasFullHistory": true,
@@ -56012,8 +56012,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.2,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.208,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -56028,11 +56028,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.236,
-          "v": 583717
-        },
         {
           "d": "2026-08-16",
           "c": 0.236,
@@ -56477,6 +56472,11 @@
           "d": "2026-12-16",
           "c": 0.2,
           "v": 509700
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.208,
+          "v": 45322
         }
       ],
       "hasFullHistory": true,
@@ -56714,7 +56714,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.532,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -56839,11 +56839,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.653,
-          "v": 201649
-        },
         {
           "d": "2026-08-16",
           "c": 0.653,
@@ -57288,6 +57283,11 @@
           "d": "2026-12-16",
           "c": 0.532,
           "v": 119424
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.532,
+          "v": 111610
         }
       ],
       "hasFullHistory": true,
@@ -57516,8 +57516,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.178,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.18,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -57602,11 +57602,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.19,
-          "v": 618278
-        },
         {
           "d": "2026-08-16",
           "c": 0.19,
@@ -58051,6 +58046,11 @@
           "d": "2026-12-16",
           "c": 0.178,
           "v": 249835
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.18,
+          "v": 130698
         }
       ],
       "hasFullHistory": true,
@@ -58295,8 +58295,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.217,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.218,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -58321,11 +58321,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.277,
-          "v": 1549021
-        },
         {
           "d": "2026-08-16",
           "c": 0.277,
@@ -58770,6 +58765,11 @@
           "d": "2026-12-16",
           "c": 0.217,
           "v": 32049
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.218,
+          "v": 62938
         }
       ],
       "hasFullHistory": true,
@@ -58983,8 +58983,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.736,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.73,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -58999,11 +58999,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.628,
-          "v": 1240015
-        },
         {
           "d": "2026-08-16",
           "c": 0.628,
@@ -59447,7 +59442,12 @@
         {
           "d": "2026-12-16",
           "c": 0.736,
-          "v": 1115059
+          "v": 1117623
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.73,
+          "v": 1139567
         }
       ],
       "hasFullHistory": true,
@@ -59684,8 +59684,8 @@
       "sector": "Transportation",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.201,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.2,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -59730,11 +59730,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.205,
-          "v": 207205
-        },
         {
           "d": "2026-08-16",
           "c": 0.205,
@@ -60178,7 +60173,12 @@
         {
           "d": "2026-12-16",
           "c": 0.201,
-          "v": 206669
+          "v": 218990
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.2,
+          "v": 291192
         }
       ],
       "hasFullHistory": true,
@@ -60407,8 +60407,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.137,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.14,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -60513,11 +60513,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.154,
-          "v": 20717
-        },
         {
           "d": "2026-08-16",
           "c": 0.154,
@@ -60962,6 +60957,11 @@
           "d": "2026-12-16",
           "c": 0.137,
           "v": 161349
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.14,
+          "v": 6000
         }
       ],
       "hasFullHistory": true,
@@ -61190,16 +61190,11 @@
       "sector": "Technology",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 1.611,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 1.531,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.705,
-          "v": 190168
-        },
         {
           "d": "2026-08-16",
           "c": 1.705,
@@ -61644,6 +61639,11 @@
           "d": "2026-12-16",
           "c": 1.611,
           "v": 14277
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1.531,
+          "v": 248914
         }
       ],
       "hasFullHistory": true,
@@ -61881,7 +61881,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.107,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -61896,11 +61896,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.134,
-          "v": 15248554
-        },
         {
           "d": "2026-08-16",
           "c": 0.134,
@@ -62344,7 +62339,12 @@
         {
           "d": "2026-12-16",
           "c": 0.107,
-          "v": 1886671
+          "v": 1887791
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.107,
+          "v": 695959
         }
       ],
       "hasFullHistory": true,
@@ -62582,7 +62582,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.191,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [
         {
@@ -62607,11 +62607,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-11",
-          "c": 0.191,
-          "v": 0
-        },
         {
           "d": "2026-08-12",
           "c": 0.191,
@@ -63056,6 +63051,11 @@
           "d": "2026-12-15",
           "c": 0.191,
           "v": 0
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.191,
+          "v": 0
         }
       ],
       "hasFullHistory": true,
@@ -63293,7 +63293,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.37,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -63338,11 +63338,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.462,
-          "v": 600465
-        },
         {
           "d": "2026-08-16",
           "c": 0.462,
@@ -63787,6 +63782,11 @@
           "d": "2026-12-16",
           "c": 0.37,
           "v": 548719
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.37,
+          "v": 754008
         }
       ],
       "hasFullHistory": true,
@@ -64023,16 +64023,11 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.183,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.181,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.239,
-          "v": 2103211
-        },
         {
           "d": "2026-08-16",
           "c": 0.239,
@@ -64477,6 +64472,11 @@
           "d": "2026-12-16",
           "c": 0.183,
           "v": 46502
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.181,
+          "v": 13501
         }
       ],
       "hasFullHistory": true,
@@ -64713,8 +64713,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.064,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0642,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -64769,11 +64769,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0732,
-          "v": 2326257
-        },
         {
           "d": "2026-08-16",
           "c": 0.0732,
@@ -65218,6 +65213,11 @@
           "d": "2026-12-16",
           "c": 0.064,
           "v": 3585596
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0642,
+          "v": 664924
         }
       ],
       "hasFullHistory": true,
@@ -65454,16 +65454,11 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.136,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.134,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.133,
-          "v": 22764
-        },
         {
           "d": "2026-08-16",
           "c": 0.133,
@@ -65908,6 +65903,11 @@
           "d": "2026-12-16",
           "c": 0.136,
           "v": 13101
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.134,
+          "v": 6867
         }
       ],
       "hasFullHistory": true,
@@ -66144,8 +66144,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.328,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.335,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -66170,11 +66170,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.338,
-          "v": 1098697
-        },
         {
           "d": "2026-08-16",
           "c": 0.338,
@@ -66619,6 +66614,11 @@
           "d": "2026-12-16",
           "c": 0.328,
           "v": 1151121
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.335,
+          "v": 656674
         }
       ],
       "hasFullHistory": true,
@@ -66855,8 +66855,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0614,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0608,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -66961,11 +66961,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0792,
-          "v": 493279
-        },
         {
           "d": "2026-08-16",
           "c": 0.0792,
@@ -67410,6 +67405,11 @@
           "d": "2026-12-16",
           "c": 0.0614,
           "v": 2183118
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0608,
+          "v": 366816
         }
       ],
       "hasFullHistory": true,
@@ -67647,7 +67647,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.174,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -67722,11 +67722,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.17,
-          "v": 81814
-        },
         {
           "d": "2026-08-16",
           "c": 0.17,
@@ -68171,6 +68166,11 @@
           "d": "2026-12-16",
           "c": 0.174,
           "v": 39527
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.174,
+          "v": 55819
         }
       ],
       "hasFullHistory": true,
@@ -69953,8 +69953,8 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.25,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.258,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -70039,11 +70039,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.194,
-          "v": 1916865
-        },
         {
           "d": "2026-08-16",
           "c": 0.194,
@@ -70488,6 +70483,11 @@
           "d": "2026-12-16",
           "c": 0.25,
           "v": 1454443
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.258,
+          "v": 2477224
         }
       ],
       "hasFullHistory": true,
@@ -70724,8 +70724,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.287,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.289,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -70760,11 +70760,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.287,
-          "v": 964273
-        },
         {
           "d": "2026-08-16",
           "c": 0.287,
@@ -71209,6 +71204,11 @@
           "d": "2026-12-16",
           "c": 0.287,
           "v": 955130
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.289,
+          "v": 1068885
         }
       ],
       "hasFullHistory": true,
@@ -71437,16 +71437,11 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.067,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0684,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0797,
-          "v": 1702234
-        },
         {
           "d": "2026-08-16",
           "c": 0.0797,
@@ -71891,6 +71886,11 @@
           "d": "2026-12-16",
           "c": 0.067,
           "v": 702871
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0684,
+          "v": 148183
         }
       ],
       "hasFullHistory": true,
@@ -72127,8 +72127,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0712,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0697,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -72223,11 +72223,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.077,
-          "v": 1069841
-        },
         {
           "d": "2026-08-16",
           "c": 0.0755,
@@ -72672,6 +72667,11 @@
           "d": "2026-12-16",
           "c": 0.0712,
           "v": 186510
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0697,
+          "v": 373420
         }
       ],
       "hasFullHistory": true,
@@ -72916,8 +72916,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.387,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.393,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -73042,11 +73042,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.445,
-          "v": 297873
-        },
         {
           "d": "2026-08-16",
           "c": 0.445,
@@ -73491,6 +73486,11 @@
           "d": "2026-12-16",
           "c": 0.387,
           "v": 57289
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.393,
+          "v": 8948
         }
       ],
       "hasFullHistory": true,
@@ -73711,8 +73711,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.122,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.118,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -73727,11 +73727,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.158,
-          "v": 133203
-        },
         {
           "d": "2026-08-16",
           "c": 0.158,
@@ -74176,6 +74171,11 @@
           "d": "2026-12-16",
           "c": 0.122,
           "v": 91687
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.118,
+          "v": 52040
         }
       ],
       "hasFullHistory": true,
@@ -74412,8 +74412,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.165,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.17,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -74438,11 +74438,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.182,
-          "v": 4476858
-        },
         {
           "d": "2026-08-16",
           "c": 0.182,
@@ -74887,6 +74882,11 @@
           "d": "2026-12-16",
           "c": 0.165,
           "v": 800
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.17,
+          "v": 39695
         }
       ],
       "hasFullHistory": true,
@@ -75123,8 +75123,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.04,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.039,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -75139,11 +75139,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.043,
-          "v": 2808095
-        },
         {
           "d": "2026-08-16",
           "c": 0.043,
@@ -75588,6 +75583,11 @@
           "d": "2026-12-16",
           "c": 0.04,
           "v": 983242
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.039,
+          "v": 758243
         }
       ],
       "hasFullHistory": true,
@@ -75816,8 +75816,8 @@
       "sector": "Industrials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.249,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.248,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -75932,11 +75932,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.262,
-          "v": 536301
-        },
         {
           "d": "2026-08-16",
           "c": 0.262,
@@ -76381,6 +76376,11 @@
           "d": "2026-12-16",
           "c": 0.249,
           "v": 666
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.248,
+          "v": 233886
         }
       ],
       "hasFullHistory": true,
@@ -76617,8 +76617,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0999,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0987,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -76703,11 +76703,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.176,
-          "v": 7496398
-        },
         {
           "d": "2026-08-16",
           "c": 0.176,
@@ -77152,6 +77147,11 @@
           "d": "2026-12-16",
           "c": 0.0999,
           "v": 189895
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0987,
+          "v": 165532
         }
       ],
       "hasFullHistory": true,
@@ -77365,8 +77365,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.201,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.209,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -77421,11 +77421,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.248,
-          "v": 263076
-        },
         {
           "d": "2026-08-16",
           "c": 0.248,
@@ -77870,6 +77865,11 @@
           "d": "2026-12-16",
           "c": 0.201,
           "v": 603
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.209,
+          "v": 1687
         }
       ],
       "hasFullHistory": true,
@@ -78799,16 +78799,11 @@
       "sector": "Consumer Staples",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.09,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.089,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0986,
-          "v": 1172651
-        },
         {
           "d": "2026-08-16",
           "c": 0.0986,
@@ -79253,6 +79248,11 @@
           "d": "2026-12-16",
           "c": 0.09,
           "v": 74382
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.089,
+          "v": 61824
         }
       ],
       "hasFullHistory": true,
@@ -79490,7 +79490,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.105,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -79545,11 +79545,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.117,
-          "v": 3109714
-        },
         {
           "d": "2026-08-16",
           "c": 0.117,
@@ -79994,6 +79989,11 @@
           "d": "2026-12-16",
           "c": 0.105,
           "v": 656328
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.105,
+          "v": 3150025
         }
       ],
       "hasFullHistory": true,
@@ -80230,16 +80230,11 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0848,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0838,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0832,
-          "v": 518062
-        },
         {
           "d": "2026-08-16",
           "c": 0.0832,
@@ -80684,6 +80679,11 @@
           "d": "2026-12-16",
           "c": 0.0848,
           "v": 1302368
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0838,
+          "v": 1330323
         }
       ],
       "hasFullHistory": true,
@@ -80913,7 +80913,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.144,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -81038,11 +81038,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.179,
-          "v": 2495607
-        },
         {
           "d": "2026-08-16",
           "c": 0.179,
@@ -81487,6 +81482,11 @@
           "d": "2026-12-16",
           "c": 0.144,
           "v": 442128
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.144,
+          "v": 477132
         }
       ],
       "hasFullHistory": true,
@@ -81723,8 +81723,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0875,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0876,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -81779,11 +81779,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0977,
-          "v": 927146
-        },
         {
           "d": "2026-08-16",
           "c": 0.0977,
@@ -82228,6 +82223,11 @@
           "d": "2026-12-16",
           "c": 0.0875,
           "v": 2934806
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0876,
+          "v": 520310
         }
       ],
       "hasFullHistory": true,
@@ -82464,8 +82464,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0663,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0656,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -82500,11 +82500,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0734,
-          "v": 842248
-        },
         {
           "d": "2026-08-16",
           "c": 0.0734,
@@ -82948,7 +82943,12 @@
         {
           "d": "2026-12-16",
           "c": 0.0663,
-          "v": 410399
+          "v": 415636
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0656,
+          "v": 1006072
         }
       ],
       "hasFullHistory": true,
@@ -83185,16 +83185,11 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.26,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.259,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.194,
-          "v": 6316938
-        },
         {
           "d": "2026-08-16",
           "c": 0.194,
@@ -83639,6 +83634,11 @@
           "d": "2026-12-16",
           "c": 0.26,
           "v": 399998
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.259,
+          "v": 2766460
         }
       ],
       "hasFullHistory": true,
@@ -83867,8 +83867,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0997,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.1008,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -83923,11 +83923,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.11,
-          "v": 85843
-        },
         {
           "d": "2026-08-16",
           "c": 0.11,
@@ -84372,6 +84367,11 @@
           "d": "2026-12-16",
           "c": 0.0997,
           "v": 452236
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.1008,
+          "v": 774
         }
       ],
       "hasFullHistory": true,
@@ -84601,7 +84601,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.102,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -84616,11 +84616,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.117,
-          "v": 377106
-        },
         {
           "d": "2026-08-16",
           "c": 0.117,
@@ -85065,6 +85060,11 @@
           "d": "2026-12-16",
           "c": 0.102,
           "v": 82199
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.102,
+          "v": 55230
         }
       ],
       "hasFullHistory": true,
@@ -85301,16 +85301,11 @@
       "sector": "Insurance",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.561,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.56,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.193,
-          "v": 90083
-        },
         {
           "d": "2026-08-16",
           "c": 0.193,
@@ -85755,6 +85750,11 @@
           "d": "2026-12-16",
           "c": 0.561,
           "v": 771226
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.56,
+          "v": 1074795
         }
       ],
       "hasFullHistory": true,
@@ -85992,7 +85992,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.105,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -86167,11 +86167,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.121,
-          "v": 1342670
-        },
         {
           "d": "2026-08-16",
           "c": 0.121,
@@ -86616,6 +86611,11 @@
           "d": "2026-12-16",
           "c": 0.105,
           "v": 22501
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.105,
+          "v": 508291
         }
       ],
       "hasFullHistory": true,
@@ -86852,16 +86852,11 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.124,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.127,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.142,
-          "v": 7574
-        },
         {
           "d": "2026-08-16",
           "c": 0.142,
@@ -87306,6 +87301,11 @@
           "d": "2026-12-16",
           "c": 0.124,
           "v": 568110
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.127,
+          "v": 261443
         }
       ],
       "hasFullHistory": true,
@@ -87526,8 +87526,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.176,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.182,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -87642,11 +87642,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.198,
-          "v": 24188
-        },
         {
           "d": "2026-08-16",
           "c": 0.198,
@@ -88091,6 +88086,11 @@
           "d": "2026-12-16",
           "c": 0.176,
           "v": 72050
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.182,
+          "v": 145011
         }
       ],
       "hasFullHistory": true,
@@ -88319,16 +88319,11 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.203,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.202,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.243,
-          "v": 530160
-        },
         {
           "d": "2026-08-16",
           "c": 0.243,
@@ -88773,6 +88768,11 @@
           "d": "2026-12-16",
           "c": 0.203,
           "v": 328082
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.202,
+          "v": 245802
         }
       ],
       "hasFullHistory": true,
@@ -89001,8 +89001,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.118,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.115,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -89027,11 +89027,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.144,
-          "v": 454660
-        },
         {
           "d": "2026-08-16",
           "c": 0.144,
@@ -89476,6 +89471,11 @@
           "d": "2026-12-16",
           "c": 0.118,
           "v": 489849
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.115,
+          "v": 1402854
         }
       ],
       "hasFullHistory": true,
@@ -89712,8 +89712,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.0893,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.089,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -89848,11 +89848,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.102,
-          "v": 1290996
-        },
         {
           "d": "2026-08-16",
           "c": 0.102,
@@ -90297,6 +90292,11 @@
           "d": "2026-12-16",
           "c": 0.0893,
           "v": 802248
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.089,
+          "v": 246098
         }
       ],
       "hasFullHistory": true,
@@ -91172,15 +91172,10 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.126,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.112,
-          "v": 372698
-        },
         {
           "d": "2026-08-16",
           "c": 0.112,
@@ -91625,6 +91620,11 @@
           "d": "2026-12-16",
           "c": 0.126,
           "v": 3504190
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.126,
+          "v": 3712305
         }
       ],
       "hasFullHistory": true,
@@ -91861,8 +91861,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.74,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.738,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -91897,11 +91897,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.88,
-          "v": 3109485
-        },
         {
           "d": "2026-08-16",
           "c": 0.88,
@@ -92346,6 +92341,11 @@
           "d": "2026-12-16",
           "c": 0.74,
           "v": 39481
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.738,
+          "v": 14169
         }
       ],
       "hasFullHistory": true,
@@ -92560,7 +92560,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.132,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -92585,11 +92585,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.125,
-          "v": 67175
-        },
         {
           "d": "2026-08-16",
           "c": 0.125,
@@ -93034,6 +93029,11 @@
           "d": "2026-12-16",
           "c": 0.132,
           "v": 2446110
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.132,
+          "v": 867800
         }
       ],
       "hasFullHistory": true,
@@ -93254,16 +93254,11 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.044,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0423,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.048,
-          "v": 2346153
-        },
         {
           "d": "2026-08-16",
           "c": 0.048,
@@ -93708,6 +93703,11 @@
           "d": "2026-12-16",
           "c": 0.044,
           "v": 1790697
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0423,
+          "v": 1049389
         }
       ],
       "hasFullHistory": true,
@@ -93944,8 +93944,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.085,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0845,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -93960,11 +93960,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.105,
-          "v": 539621
-        },
         {
           "d": "2026-08-16",
           "c": 0.105,
@@ -94409,6 +94404,11 @@
           "d": "2026-12-16",
           "c": 0.085,
           "v": 36192
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0845,
+          "v": 16782
         }
       ],
       "hasFullHistory": true,
@@ -94645,8 +94645,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.064,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0637,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -94681,11 +94681,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0709,
-          "v": 738428
-        },
         {
           "d": "2026-08-16",
           "c": 0.0709,
@@ -95130,6 +95125,11 @@
           "d": "2026-12-16",
           "c": 0.064,
           "v": 219862
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0637,
+          "v": 435153
         }
       ],
       "hasFullHistory": true,
@@ -95358,8 +95358,8 @@
       "sector": "Financial Services",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.139,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.143,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -95474,11 +95474,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.135,
-          "v": 2533108
-        },
         {
           "d": "2026-08-16",
           "c": 0.135,
@@ -95923,6 +95918,11 @@
           "d": "2026-12-16",
           "c": 0.139,
           "v": 1553422
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.143,
+          "v": 2399975
         }
       ],
       "hasFullHistory": true,
@@ -96159,8 +96159,8 @@
       "sector": "Real Estate",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.14,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.141,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -96205,11 +96205,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.137,
-          "v": 1978057
-        },
         {
           "d": "2026-08-16",
           "c": 0.137,
@@ -96654,6 +96649,11 @@
           "d": "2026-12-16",
           "c": 0.14,
           "v": 2917872
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.141,
+          "v": 1598152
         }
       ],
       "hasFullHistory": true,
@@ -96883,15 +96883,10 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.335,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.359,
-          "v": 0
-        },
         {
           "d": "2026-08-13",
           "c": 0.359,
@@ -97336,6 +97331,11 @@
           "d": "2026-12-15",
           "c": 0.335,
           "v": 0
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.335,
+          "v": 0
         }
       ],
       "hasFullHistory": true,
@@ -97564,8 +97564,8 @@
       "sector": "Consumer Discretionary",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.173,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.171,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -97600,11 +97600,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.189,
-          "v": 5075
-        },
         {
           "d": "2026-08-16",
           "c": 0.189,
@@ -98049,6 +98044,11 @@
           "d": "2026-12-16",
           "c": 0.173,
           "v": 11121
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.171,
+          "v": 1000
         }
       ],
       "hasFullHistory": true,
@@ -98285,8 +98285,8 @@
       "sector": "Consumer Discretionary",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.141,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.143,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -98371,11 +98371,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0948,
-          "v": 468465
-        },
         {
           "d": "2026-08-16",
           "c": 0.0948,
@@ -98820,6 +98815,11 @@
           "d": "2026-12-16",
           "c": 0.141,
           "v": 6766193
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.143,
+          "v": 3480092
         }
       ],
       "hasFullHistory": true,
@@ -99056,8 +99056,8 @@
       "sector": "Technology",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.77,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.802,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -99102,11 +99102,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 1.005,
-          "v": 1053415
-        },
         {
           "d": "2026-08-16",
           "c": 1.005,
@@ -99551,6 +99546,11 @@
           "d": "2026-12-16",
           "c": 0.77,
           "v": 3326754
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.802,
+          "v": 1920535
         }
       ],
       "hasFullHistory": true,
@@ -99788,7 +99788,7 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.225,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -99853,11 +99853,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.254,
-          "v": 163060
-        },
         {
           "d": "2026-08-16",
           "c": 0.254,
@@ -100302,6 +100297,11 @@
           "d": "2026-12-16",
           "c": 0.225,
           "v": 180835
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.225,
+          "v": 50535
         }
       ],
       "hasFullHistory": true,
@@ -100538,16 +100538,11 @@
       "sector": "Financial Services",
       "marketType": "Auction Market",
       "isin": null,
-      "lastClosePrice": 0.0312,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0313,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0343,
-          "v": 2586226
-        },
         {
           "d": "2026-08-16",
           "c": 0.0343,
@@ -100992,6 +100987,11 @@
           "d": "2026-12-16",
           "c": 0.0312,
           "v": 1443939
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0313,
+          "v": 3722859
         }
       ],
       "hasFullHistory": true,
@@ -101237,15 +101237,10 @@
       "marketType": "Main Market",
       "isin": null,
       "lastClosePrice": 0.102,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.111,
-          "v": 2624176
-        },
         {
           "d": "2026-08-16",
           "c": 0.111,
@@ -101690,6 +101685,11 @@
           "d": "2026-12-16",
           "c": 0.102,
           "v": 388665
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.102,
+          "v": 1903251
         }
       ],
       "hasFullHistory": true,
@@ -101918,16 +101918,11 @@
       "sector": "Real Estate",
       "marketType": "Auction Market",
       "isin": null,
-      "lastClosePrice": 0.0536,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.0545,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0648,
-          "v": 235235
-        },
         {
           "d": "2026-08-16",
           "c": 0.0648,
@@ -102372,6 +102367,11 @@
           "d": "2026-12-16",
           "c": 0.0536,
           "v": 466674
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.0545,
+          "v": 97954
         }
       ],
       "hasFullHistory": true,
@@ -102600,16 +102600,11 @@
       "sector": "Oil & Gas",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.221,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.2,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.269,
-          "v": 25034
-        },
         {
           "d": "2026-08-16",
           "c": 0.269,
@@ -103054,6 +103049,11 @@
           "d": "2026-12-16",
           "c": 0.221,
           "v": 71734
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.2,
+          "v": 108250
         }
       ],
       "hasFullHistory": true,
@@ -103290,8 +103290,8 @@
       "sector": "Basic Materials",
       "marketType": "Main Market",
       "isin": null,
-      "lastClosePrice": 0.16,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.163,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [
         {
@@ -103316,11 +103316,6 @@
         }
       ],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.157,
-          "v": 189926
-        },
         {
           "d": "2026-08-16",
           "c": 0.157,
@@ -103765,6 +103760,11 @@
           "d": "2026-12-16",
           "c": 0.16,
           "v": 246244
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.163,
+          "v": 37630
         }
       ],
       "hasFullHistory": true,
@@ -104713,16 +104713,11 @@
       "sector": "Real Estate",
       "marketType": "Auction Market",
       "isin": null,
-      "lastClosePrice": 0.179,
-      "lastClosePriceDate": "2026-12-16",
+      "lastClosePrice": 0.182,
+      "lastClosePriceDate": "2026-12-17",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-13",
-          "c": 0.0554,
-          "v": 0
-        },
         {
           "d": "2026-08-16",
           "c": 0.5036,
@@ -105167,6 +105162,11 @@
           "d": "2026-12-16",
           "c": 0.179,
           "v": 453215
+        },
+        {
+          "d": "2026-12-17",
+          "c": 0.182,
+          "v": 95864
         }
       ],
       "hasFullHistory": true,
@@ -105403,16 +105403,11 @@
       "sector": "Industrials",
       "marketType": "Auction Market",
       "isin": null,
-      "lastClosePrice": 0.148,
-      "lastClosePriceDate": "2026-12-15",
+      "lastClosePrice": 0.147,
+      "lastClosePriceDate": "2026-12-16",
       "verified": false,
       "dividends": [],
       "recentPrices": [
-        {
-          "d": "2026-08-12",
-          "c": 0.224,
-          "v": 1851490
-        },
         {
           "d": "2026-08-13",
           "c": 0.223,
@@ -105857,6 +105852,11 @@
           "d": "2026-12-15",
           "c": 0.148,
           "v": 459117
+        },
+        {
+          "d": "2026-12-16",
+          "c": 0.147,
+          "v": 76328
         }
       ],
       "hasFullHistory": true,
