@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T17:18:50.801477+00:00",
+  "lastUpdated": "2026-12-22T17:53:00.233476+00:00",
   "currency": "KWD",
   "stockCount": 139,
   "stocks": [
@@ -8536,7 +8536,7 @@
         {
           "d": "2026-12-22",
           "c": 0.261,
-          "v": 3794490
+          "v": 4016656
         }
       ],
       "hasFullHistory": true,
@@ -10130,7 +10130,7 @@
         {
           "d": "2026-12-22",
           "c": 0.571,
-          "v": 286492
+          "v": 259310
         }
       ],
       "hasFullHistory": true,
@@ -10979,7 +10979,7 @@
         {
           "d": "2026-12-22",
           "c": 0.16,
-          "v": 5104402
+          "v": 5137318
         }
       ],
       "hasFullHistory": true,
@@ -25431,7 +25431,7 @@
         {
           "d": "2026-12-22",
           "c": 0.19,
-          "v": 104990
+          "v": 66490
         }
       ],
       "hasFullHistory": true,
@@ -32882,7 +32882,7 @@
         {
           "d": "2026-12-22",
           "c": 0.314,
-          "v": 187617
+          "v": 184841
         }
       ],
       "hasFullHistory": true,
@@ -39685,7 +39685,128 @@
       "lastClosePrice": 1.194,
       "lastClosePriceDate": "2026-12-22",
       "verified": false,
-      "dividends": [],
+      "dividends": [
+        {
+          "fiscalYear": 2026,
+          "type": "cash",
+          "amountPerShare": 0.095,
+          "currency": "KWD",
+          "exDate": "2026-06-11",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2025,
+          "type": "cash",
+          "amountPerShare": 0.07,
+          "currency": "KWD",
+          "exDate": "2025-06-30",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2024,
+          "type": "cash",
+          "amountPerShare": 0.06,
+          "currency": "KWD",
+          "exDate": "2024-06-13",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2023,
+          "type": "cash",
+          "amountPerShare": 0.05,
+          "currency": "KWD",
+          "exDate": "2023-06-07",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2022,
+          "type": "cash",
+          "amountPerShare": 0.035,
+          "currency": "KWD",
+          "exDate": "2022-05-22",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2021,
+          "type": "cash",
+          "amountPerShare": 0.064,
+          "currency": "KWD",
+          "exDate": "2021-05-17",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2020,
+          "type": "cash",
+          "amountPerShare": 0.07,
+          "currency": "KWD",
+          "exDate": "2020-07-09",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2019,
+          "type": "cash",
+          "amountPerShare": 0.07,
+          "currency": "KWD",
+          "exDate": "2019-04-18",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2018,
+          "type": "cash",
+          "amountPerShare": 0.06,
+          "currency": "KWD",
+          "exDate": "2018-04-04",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2017,
+          "type": "stock",
+          "amountPerShare": 0,
+          "currency": "KWD",
+          "exDate": "2017-08-08",
+          "paymentDate": null,
+          "bonusSharesPercent": 74,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2017,
+          "type": "cash",
+          "amountPerShare": 0.08,
+          "currency": "KWD",
+          "exDate": "2017-05-31",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        },
+        {
+          "fiscalYear": 2016,
+          "type": "cash",
+          "amountPerShare": 0.06,
+          "currency": "KWD",
+          "exDate": "2016-05-03",
+          "paymentDate": null,
+          "bonusSharesPercent": null,
+          "agmDate": null
+        }
+      ],
       "recentPrices": [
         {
           "d": "2026-08-19",
@@ -41165,228 +41286,7 @@
       "lastClosePrice": 0.351,
       "lastClosePriceDate": "2026-12-22",
       "verified": false,
-      "dividends": [
-        {
-          "fiscalYear": 2026,
-          "type": "cash_final",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2026-11-16",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2026,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2026-08-24",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2026,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2026-05-25",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2026,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2026-04-20",
-          "paymentDate": null,
-          "bonusSharesPercent": 10,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2026,
-          "type": "cash_interim",
-          "amountPerShare": 0.01,
-          "currency": "KWD",
-          "exDate": "2026-04-20",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2025,
-          "type": "cash",
-          "amountPerShare": 0.01,
-          "currency": "KWD",
-          "exDate": "2025-04-22",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2025,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2025-04-22",
-          "paymentDate": null,
-          "bonusSharesPercent": 8,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2024,
-          "type": "cash",
-          "amountPerShare": 0.007,
-          "currency": "KWD",
-          "exDate": "2024-05-14",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2024,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2024-05-14",
-          "paymentDate": null,
-          "bonusSharesPercent": 10,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2023,
-          "type": "cash",
-          "amountPerShare": 0.006,
-          "currency": "KWD",
-          "exDate": "2023-05-08",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2023,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2023-05-08",
-          "paymentDate": null,
-          "bonusSharesPercent": 9,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2022,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2022-05-17",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2022,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2022-05-17",
-          "paymentDate": null,
-          "bonusSharesPercent": 9,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2021,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2021-04-19",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2021,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2021-04-19",
-          "paymentDate": null,
-          "bonusSharesPercent": 8,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2020,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2020-05-04",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2020,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2020-05-04",
-          "paymentDate": null,
-          "bonusSharesPercent": 8,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2019,
-          "type": "cash",
-          "amountPerShare": 0.005,
-          "currency": "KWD",
-          "exDate": "2019-05-06",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2019,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2019-05-06",
-          "paymentDate": null,
-          "bonusSharesPercent": 6,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2018,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2018-05-13",
-          "paymentDate": null,
-          "bonusSharesPercent": 10,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2017,
-          "type": "stock",
-          "amountPerShare": 0,
-          "currency": "KWD",
-          "exDate": "2017-06-18",
-          "paymentDate": null,
-          "bonusSharesPercent": 8,
-          "agmDate": null
-        },
-        {
-          "fiscalYear": 2016,
-          "type": "cash",
-          "amountPerShare": 0.01,
-          "currency": "KWD",
-          "exDate": "2016-04-26",
-          "paymentDate": null,
-          "bonusSharesPercent": null,
-          "agmDate": null
-        }
-      ],
+      "dividends": [],
       "recentPrices": [
         {
           "d": "2026-08-19",
@@ -52566,7 +52466,7 @@
         {
           "d": "2026-12-22",
           "c": 0.215,
-          "v": 643361
+          "v": 595361
         }
       ],
       "hasFullHistory": true,
@@ -54098,7 +53998,7 @@
         {
           "d": "2026-12-22",
           "c": 0.12,
-          "v": 54505
+          "v": 38893
         }
       ],
       "hasFullHistory": true,
@@ -56355,7 +56255,7 @@
         {
           "d": "2026-12-22",
           "c": 0.195,
-          "v": 74314
+          "v": 112512
         }
       ],
       "hasFullHistory": true,
@@ -58648,7 +58548,7 @@
         {
           "d": "2026-12-22",
           "c": 0.218,
-          "v": 10037
+          "v": 10036
         }
       ],
       "hasFullHistory": true,
@@ -74054,7 +73954,7 @@
         {
           "d": "2026-12-22",
           "c": 0.12,
-          "v": 2342736
+          "v": 2307236
         }
       ],
       "hasFullHistory": true,
@@ -90175,7 +90075,7 @@
         {
           "d": "2026-12-22",
           "c": 0.0876,
-          "v": 58063
+          "v": 67782
         }
       ],
       "hasFullHistory": true,
